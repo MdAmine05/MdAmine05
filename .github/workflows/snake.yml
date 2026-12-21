@@ -1,11 +1,6 @@
 name: Contribution snake
 on:
-  schedule:
-    - cron: '23 4 * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['snake.py']
 
 permissions:
   contents: write
