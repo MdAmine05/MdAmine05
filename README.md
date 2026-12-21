@@ -14,29 +14,43 @@ I’m Mohamed Amine Bazza, a master’s student in **IT Security and Big Data** 
 
 ## Technical skills
 
-### Cloud & automation
+### Cloud & infrastructure
 
-![Linux](./badges/linux.svg) ![Docker](./badges/docker.svg) ![Docker Compose](./badges/docker-compose.svg) ![OpenStack](./badges/openstack.svg) ![Terraform](./badges/terraform.svg) ![Python](./badges/python.svg) ![Bash](./badges/bash.svg)
+![Azure AKS](./badges/azure-aks.svg) ![OpenStack](./badges/openstack.svg) ![Linux](./badges/linux.svg) ![KVM](./badges/kvm.svg) ![VirtualBox](./badges/virtualbox.svg) ![Windows Server](./badges/windows-server.svg) ![Active Directory](./badges/active-directory.svg)
 
-I provision virtual machines with Terraform and use Python to check service availability through OpenStack APIs.
+I use Terraform to provision OpenStack instances and Python to check their availability against service-level targets.
 
-### Secure delivery
+### Containers & orchestration
 
-![Git](./badges/git.svg) ![GitHub Actions](./badges/github-actions.svg) ![Trivy](./badges/trivy.svg) ![CycloneDX](./badges/cyclonedx.svg) ![GHCR](./badges/ghcr.svg)
+![Docker](./badges/docker.svg) ![Docker Compose](./badges/docker-compose.svg) ![Kubernetes](./badges/kubernetes.svg) ![K3s](./badges/k3s.svg) ![GitOps](./badges/gitops.svg) ![Argo CD](./badges/argo-cd.svg)
 
-My CI pipeline runs tests, builds a container image, generates a software bill of materials, and blocks publication when Trivy finds a critical vulnerability with a known fix.
+### CI/CD & infrastructure as code
 
-### Network & web security
+![Git](./badges/git.svg) ![GitHub](./badges/github.svg) ![GitHub Actions](./badges/github-actions.svg) ![GHCR](./badges/ghcr.svg) ![Terraform](./badges/terraform.svg) ![Ansible](./badges/ansible.svg)
 
-![pfSense](./badges/pfsense.svg) ![iptables](./badges/iptables.svg) ![Nginx](./badges/nginx.svg) ![OWASP Top 10](./badges/owasp-top-10.svg)
+### DevSecOps & application security
 
-I segment application, database, and management traffic with VLANs and firewall rules. During my web security internship, I hardened a Linux server and tested patches in Docker before deployment.
+![Trivy](./badges/trivy.svg) ![CycloneDX](./badges/cyclonedx.svg) ![HashiCorp Vault](./badges/hashicorp-vault.svg) ![OWASP Top 10](./badges/owasp-top-10.svg) ![Burp Suite](./badges/burp-suite.svg) ![Kali Linux](./badges/kali-linux.svg)
 
-### Monitoring & detection
+My CI pipeline generates a CycloneDX software bill of materials (SBOM) and blocks image publication when Trivy finds a critical vulnerability with a known fix.
 
-![Prometheus](./badges/prometheus.svg) ![Grafana](./badges/grafana.svg) ![Loki](./badges/loki.svg) ![Kafka](./badges/kafka.svg) ![Apache Spark](./badges/apache-spark.svg)
+### Network & infrastructure security
 
-I use metrics and logs to monitor infrastructure health. For security events, I use Kafka and Spark to detect repeated authentication failures and connection spikes.
+![pfSense](./badges/pfsense.svg) ![VLANs](./badges/vlans.svg) ![iptables](./badges/iptables.svg) ![nftables](./badges/nftables.svg) ![Suricata](./badges/suricata.svg) ![Fail2Ban](./badges/fail2ban.svg) ![Nginx](./badges/nginx.svg)
+
+I use network segmentation and firewall rules to restrict traffic between services. During my web security internship, I hardened a Linux server and tested patches in Docker before deployment.
+
+### Monitoring & threat detection
+
+![Prometheus](./badges/prometheus.svg) ![Grafana](./badges/grafana.svg) ![Loki](./badges/loki.svg) ![Promtail](./badges/promtail.svg) ![Kafka](./badges/kafka.svg) ![Apache Spark](./badges/apache-spark.svg)
+
+I use Spark Structured Streaming to detect repeated authentication failures and connection spikes in events from Kafka.
+
+### Scripting & databases
+
+![Python](./badges/python.svg) ![Bash](./badges/bash.svg) ![PowerShell](./badges/powershell.svg) ![SQL](./badges/sql.svg) ![PostgreSQL](./badges/postgresql.svg) ![MySQL](./badges/mysql.svg) ![SQL Server](./badges/sql-server.svg)
+
+**Core concepts** · IAM and RBAC · Least privilege · Shared responsibility · High availability · SLA monitoring · Shift-left security · Agile and Scrum
 
 ## Selected work
 
