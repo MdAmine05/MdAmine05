@@ -4,6 +4,7 @@
   <a href="https://mdamine05.github.io/portfolio/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
   <a href="#selected-work">Selected work</a> &nbsp; · &nbsp;
   <a href="#technical-skills">Technical skills</a> &nbsp; · &nbsp;
+  <a href="#github-stats">GitHub stats</a> &nbsp; · &nbsp;
   <a href="https://github.com/MdAmine05?tab=repositories">All repositories</a>
 </p>
 
@@ -35,61 +36,83 @@ How do you query and update data spread across four database engines? I used SQL
 
 ## Technical skills
 
-| Area | Core skills |
-| :--- | :--- |
-| **Cloud & platforms** | Azure AKS · Kubernetes · K3s · OpenStack · Docker · Terraform · Ansible |
-| **Delivery & security** | GitHub Actions · GitOps · Argo CD · Trivy · CycloneDX · HashiCorp Vault |
-| **Systems & networking** | Linux · Windows Server · Active Directory · pfSense · VLANs · Suricata |
-| **Observability** | Prometheus · Grafana · Loki · Promtail · alerting · SLA monitoring |
-| **Data engineering** | Kafka · Apache Spark · PySpark · SQL Server · SSIS · PostgreSQL · Oracle · Db2 |
-| **Development** | Python · Java · C · TypeScript · JavaScript · PHP · SQL · Bash · PowerShell |
-| **AI & analytics** | PyTorch · scikit-learn · Hugging Face Transformers · computer vision · Arabic NLP |
+### Cloud & virtualization
 
-<details>
-<summary><strong>Cloud architecture, DevSecOps and reliability</strong></summary>
+![Azure AKS](./badges/azure-aks.svg) ![Kubernetes](./badges/kubernetes.svg) ![K3s](./badges/k3s.svg) ![OpenStack](./badges/openstack.svg) ![DevStack](./badges/devstack.svg) ![Nova](./badges/nova.svg) ![Keystone](./badges/keystone.svg) ![Neutron](./badges/neutron.svg) ![KVM](./badges/kvm.svg) ![VirtualBox](./badges/virtualbox.svg) ![Docker](./badges/docker.svg) ![Docker Compose](./badges/docker-compose.svg) ![Terraform](./badges/terraform.svg) ![Ansible](./badges/ansible.svg)
 
-- **Infrastructure** — DevStack, Nova, Keystone, Neutron, VirtualBox, KVM, Docker Compose, infrastructure as code, and IaaS, PaaS, and SaaS service models.
-- **Delivery** — Git, GitHub, CI/CD, GitHub Container Registry, declarative deployments, drift detection, container scanning, SBOM generation, and secrets management.
-- **Operations** — Nginx, cPanel, WordPress, Google Search Console, backup planning, staging environments, metrics, log aggregation, dashboards, and high availability with Keepalived.
-- **Engineering practices** — Agile and Scrum, early security testing, least privilege, IAM, RBAC, and shared responsibility in the cloud.
+<sub>Infrastructure as code · IaaS, PaaS and SaaS · shared responsibility</sub>
 
-</details>
+### DevSecOps & delivery
 
-<details>
-<summary><strong>Security operations, network defense and application security</strong></summary>
+![Git](./badges/git.svg) ![GitHub](./badges/github.svg) ![GitHub Actions](./badges/github-actions.svg) ![GHCR](./badges/ghcr.svg) ![Argo CD](./badges/argo-cd.svg) ![Trivy](./badges/trivy.svg) ![CycloneDX](./badges/cyclonedx.svg) ![HashiCorp Vault](./badges/hashicorp-vault.svg) ![GitOps](./badges/gitops.svg) ![CI/CD](./badges/ci-cd.svg) ![SBOM](./badges/sbom.svg)
 
-- **Network defense** — DMZ design, network segmentation, default-deny firewalls, iptables, nftables, Fail2Ban, SSH, TLS, and intrusion detection.
-- **Security operations** — Linux hardening, access reviews, patch validation, web security headers, log analysis, and windowed anomaly detection.
-- **Labs and competitions** — Kali Linux, Burp Suite, DVWA, OWASP Top 10, web security, digital forensics and incident response (DFIR), red team exercises, and CVE analysis.
+<sub>Declarative deployments · drift detection · image scanning · secrets management · Agile and Scrum</sub>
 
-</details>
+### Systems & network defense
 
-<details>
-<summary><strong>Databases, streaming and distributed systems</strong></summary>
+![Linux](./badges/linux.svg) ![Windows Server](./badges/windows-server.svg) ![Active Directory](./badges/active-directory.svg) ![pfSense](./badges/pfsense.svg) ![Suricata](./badges/suricata.svg) ![Fail2Ban](./badges/fail2ban.svg) ![iptables](./badges/iptables.svg) ![nftables](./badges/nftables.svg) ![Keepalived](./badges/keepalived.svg) ![SSH](./badges/ssh.svg) ![TLS](./badges/tls.svg) ![VLANs](./badges/vlans.svg) ![DMZ](./badges/dmz.svg)
 
-- **Database engineering** — T-SQL, SQL Server Agent, MySQL, SQLite, ODBC, MSDTC, linked servers, query federation, distributed transactions, and replication.
-- **Data pipelines** — SSIS packages, ETL, Spark Structured Streaming, time windows, event aggregation, pandas, and Excel automation with openpyxl.
+<sub>Linux hardening · network segmentation · default-deny firewall rules · intrusion detection · high availability</sub>
 
-</details>
+### Application security & labs
 
-<details>
-<summary><strong>Application development and automation</strong></summary>
+![OWASP Top 10](./badges/owasp-top-10.svg) ![Kali Linux](./badges/kali-linux.svg) ![Burp Suite](./badges/burp-suite.svg) ![DVWA](./badges/dvwa.svg) ![DFIR](./badges/dfir.svg) ![CTFs](./badges/ctfs.svg) ![IAM](./badges/iam.svg) ![RBAC](./badges/rbac.svg)
 
-- **Backend** — REST APIs, Flask, Spring Boot, Laravel, PHP PDO, and database-backed applications.
-- **Frontend** — HTML, CSS, [Angular](https://github.com/MdAmine05/GlobeTreck), RxJS, Bootstrap, MapLibre GL, React, Vite, Tailwind CSS, Material UI, Radix UI, React Query, Zod, and Recharts.
-- **Desktop and simulation** — Java Swing, MaDKit, multi-agent systems, Tkinter, threading, and command-line interfaces.
-- **Automation** — Beautiful Soup, Requests, pdfplumber, SMTP, JSON, and the OpenAI Python SDK.
+<sub>Least privilege · access reviews · patch validation · security headers · red team exercises · CVE analysis</sub>
 
-</details>
+### Monitoring & web operations
 
-<details>
-<summary><strong>Machine learning, computer vision and language models</strong></summary>
+![Prometheus](./badges/prometheus.svg) ![Grafana](./badges/grafana.svg) ![Loki](./badges/loki.svg) ![Promtail](./badges/promtail.svg) ![Nginx](./badges/nginx.svg) ![cPanel](./badges/cpanel.svg) ![WordPress](./badges/wordpress.svg) ![Google Search Console](./badges/google-search-console.svg) ![SLA monitoring](./badges/sla-monitoring.svg)
 
-- **Model development** — Jupyter, Matplotlib, KNN, regression, classification, and [multilayer perceptrons](https://github.com/MdAmine05/Deep-Learning-Lab-1-PyTorch-MLPs-for-Regression-and-Multi-class-Classification).
-- **Computer vision** — [CNNs, Faster R-CNN, VGG16, AlexNet, and vision transformers](https://github.com/MdAmine05/Deep-Learning-Atelier-2-CNN-Faster-R-CNN-fine-tuning-VGG16-AlexNet-et-Vision-Transformer-sur-MNIST), transfer learning, and fine-tuning.
-- **Language models** — RNNs, bidirectional RNNs, GRUs, LSTMs, GPT-2, local inference with Ollama, prompt engineering, and OWASP LLM risks.
+<sub>Dashboards and alerts · log aggregation · staging environments · backup planning</sub>
 
-</details>
+### Databases & integration
+
+![SQL Server](./badges/sql-server.svg) ![T-SQL](./badges/t-sql.svg) ![SSIS](./badges/ssis.svg) ![SQL Server Agent](./badges/sql-server-agent.svg) ![Oracle](./badges/oracle.svg) ![IBM Db2](./badges/ibm-db2.svg) ![PostgreSQL](./badges/postgresql.svg) ![MySQL](./badges/mysql.svg) ![SQLite](./badges/sqlite.svg) ![ODBC](./badges/odbc.svg) ![MSDTC](./badges/msdtc.svg) ![ETL](./badges/etl.svg)
+
+<sub>Linked servers · query federation · distributed transactions · replication</sub>
+
+### Streaming & data analysis
+
+![Kafka](./badges/kafka.svg) ![Apache Spark](./badges/apache-spark.svg) ![PySpark](./badges/pyspark.svg) ![Structured Streaming](./badges/structured-streaming.svg) ![pandas](./badges/pandas.svg) ![Jupyter](./badges/jupyter.svg) ![Matplotlib](./badges/matplotlib.svg) ![openpyxl](./badges/openpyxl.svg)
+
+<sub>Time windows · event aggregation · anomaly detection · spreadsheet automation</sub>
+
+### Languages & scripting
+
+![Python](./badges/python.svg) ![Java](./badges/java.svg) ![C](./badges/c.svg) ![JavaScript](./badges/javascript.svg) ![TypeScript](./badges/typescript.svg) ![PHP](./badges/php.svg) ![SQL](./badges/sql.svg) ![Bash](./badges/bash.svg) ![PowerShell](./badges/powershell.svg) ![HTML5](./badges/html5.svg) ![CSS](./badges/css.svg) ![JSON](./badges/json.svg)
+
+<sub>Object-oriented programming · command-line tools · shell scripting</sub>
+
+### Backend, desktop & automation
+
+![Flask](./badges/flask.svg) ![Spring Boot](./badges/spring-boot.svg) ![Laravel](./badges/laravel.svg) ![PHP PDO](./badges/php-pdo.svg) ![REST APIs](./badges/rest-apis.svg) ![Java Swing](./badges/java-swing.svg) ![MaDKit](./badges/madkit.svg) ![Tkinter](./badges/tkinter.svg) ![Beautiful Soup](./badges/beautiful-soup.svg) ![Requests](./badges/requests.svg) ![pdfplumber](./badges/pdfplumber.svg) ![SMTP](./badges/smtp.svg) ![OpenAI SDK](./badges/openai-sdk.svg)
+
+<sub>Database-backed applications · multi-agent simulation · threading · PDF extraction · web scraping</sub>
+
+### Frontend & visualization
+
+![Angular](./badges/angular.svg) ![RxJS](./badges/rxjs.svg) ![React](./badges/react.svg) ![Vite](./badges/vite.svg) ![Tailwind CSS](./badges/tailwind-css.svg) ![Bootstrap](./badges/bootstrap.svg) ![Material UI](./badges/material-ui.svg) ![Radix UI](./badges/radix-ui.svg) ![React Query](./badges/react-query.svg) ![Zod](./badges/zod.svg) ![Recharts](./badges/recharts.svg) ![MapLibre GL](./badges/maplibre-gl.svg)
+
+<sub>[Angular project](https://github.com/MdAmine05/GlobeTreck) · responsive interfaces · interactive maps</sub>
+
+### Machine learning & NLP
+
+![PyTorch](./badges/pytorch.svg) ![scikit-learn](./badges/scikit-learn.svg) ![Hugging Face](./badges/hugging-face.svg) ![Transformers](./badges/transformers.svg) ![Ollama](./badges/ollama.svg) ![GPT-2](./badges/gpt-2.svg) ![KNN](./badges/knn.svg) ![MLP](./badges/mlp.svg) ![CNN](./badges/cnn.svg) ![Faster R-CNN](./badges/faster-r-cnn.svg) ![VGG16](./badges/vgg16.svg) ![AlexNet](./badges/alexnet.svg) ![ViT](./badges/vit.svg) ![RNN](./badges/rnn.svg) ![BiRNN](./badges/birnn.svg) ![GRU](./badges/gru.svg) ![LSTM](./badges/lstm.svg)
+
+<sub>Regression · classification · transfer learning · fine-tuning · Arabic text generation · prompt engineering · OWASP LLM risks</sub>
+
+[Multilayer perceptrons](https://github.com/MdAmine05/Deep-Learning-Lab-1-PyTorch-MLPs-for-Regression-and-Multi-class-Classification) · [CNNs, Faster R-CNN, VGG16, AlexNet, and vision transformers](https://github.com/MdAmine05/Deep-Learning-Atelier-2-CNN-Faster-R-CNN-fine-tuning-VGG16-AlexNet-et-Vision-Transformer-sur-MNIST)
+
+<sub>Badge artwork adapted from [Simple Icons](https://simpleicons.org/).</sub>
+
+## GitHub stats
+
+<p align="center">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MdAmine05&amp;theme=github_dark" alt="Contribution history and public repository count">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MdAmine05&amp;theme=github_dark" alt="Stars, commits, pull requests, issues and repositories contributed to">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MdAmine05&amp;theme=github_dark" alt="Top languages by public repository count">
+</p>
 
 ## Contribution snake
 
