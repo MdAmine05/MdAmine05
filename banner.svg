@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 218" role="img" aria-label="Mohamed Amine Bazza — DevOps, DevSecOps and Cloud Security">
+<defs>
+ <linearGradient id="bg"><stop stop-color="#091525"/><stop offset="1" stop-color="#182443"/></linearGradient>
+ <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#7291ad" opacity=".28"/></pattern>
+ <g id="layer" stroke-linejoin="round" stroke-width="2"><path d="M-94 0 0 43 94 0V12L0 55 -94 12Z" fill="#0d1931"/><path d="M-94 0 0 -43 94 0 0 43Z"/><path d="M0 43V55"/></g>
+</defs>
+<rect width="1000" height="218" rx="17" fill="url(#bg)"/>
+<path d="M590 0H980V218H590Z" fill="url(#grid)"/>
+<g font-family="Consolas,monospace" fill="#64f5d1" font-size="17" letter-spacing="2">
+<text x="46" y="55">&gt;_  MdAmine05</text>
+<text x="44" y="121" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="51" letter-spacing="-1.5" fill="#f5f8ff">Mohamed Amine Bazza</text>
+<text x="47" y="169" font-size="21" letter-spacing=".4" fill="#bfd2e5">DevOps  /  DevSecOps  /  Cloud Security</text>
+</g>
+<g transform="translate(816 65)">
+<path d="M-94 74h-36l-32 -32h-41M94 37h36l28 -28" fill="none" stroke="#7f95c5" stroke-width="2"/>
+<circle cx="-203" cy="42" r="5" fill="#64f5d1"/><circle cx="158" cy="9" r="5" fill="#b39aff"/>
+<use href="#layer" y="74" stroke="#a88bff" fill="#413a79"/>
+<use href="#layer" y="37" stroke="#71baff" fill="#214877"/>
+<use href="#layer" stroke="#64f5d1" fill="#125453"/>
+<path d="M0 -22 34 -12V1Q30 15 0 23Q-30 15 -34 1V-12Z" fill="#64f5d1"/>
+<path d="M-14 -1 -4 7 15 -7" stroke="#103949" stroke-width="5" fill="none"/>
+</g></svg>
