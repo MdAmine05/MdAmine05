@@ -56,10 +56,12 @@ I use Spark Structured Streaming to detect repeated authentication failures and 
 
 | Project | What to look for |
 | :--- | :--- |
+| [**DevSecOps platform**](https://github.com/MdAmine05/devsecops-platform) | A GitHub Actions pipeline with an SBOM and a Trivy gate, GitOps on K3s with Argo CD, tested network policies, and an Azure AKS environment built with Terraform. |
 | [Secure infrastructure lab](https://github.com/MdAmine05/secure-virtualized-infrastructure) | A three-VM network with isolated services, restricted traffic between segments, and centralized logs. |
-| [OpenStack private cloud](https://github.com/MdAmine05/openstack-cloud-project) | Terraform provisioning and a Python availability monitor built around Nova, Keystone, and Neutron. |
+| [OpenStack private cloud](https://github.com/MdAmine05/openstack-cloud-project) | Terraform provisioning on DevStack and a Python script that checks instance availability against a 99.5% target. |
 | [Real-time anomaly detection](https://github.com/MdAmine05/projet-bigdata-spark) | A streaming pipeline that turns security events into PostgreSQL alerts and Grafana dashboards. |
 | [Distributed database lab](https://github.com/MdAmine05/sql-server-distributed-databases) | An Active Directory environment connecting four database engines, with replication, distributed transactions, and incident notes. |
+| [ISO 27001 risk management](https://github.com/MdAmine05/eramba-grc-iso27001) | Risks, controls, and audits for a fictional company, configured in the Eramba GRC platform. Built in a team of two. |
 
 ## GitHub stats
 
